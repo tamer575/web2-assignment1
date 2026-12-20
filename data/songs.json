@@ -1,0 +1,47 @@
+[
+  {
+    "id": "61081a86-27a2-45cf-8feb-483217e0e1db",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Synth-pop",
+    "durationSec": 200,
+    "createdAt": "2026-12-20T12:00:00.000Z",
+    "updatedAt": "2026-12-20T12:00:00.000Z"
+  },
+  {
+    "id": "f9a74c8f-5100-41cf-b40e-29dc2cb2c84e",
+    "title": "Starboy",
+    "artist": "The Weeknd",
+    "genre": "R&B",
+    "durationSec": 230,
+    "createdAt": "2026-12-20T12:05:00.000Z",
+    "updatedAt": "2026-12-20T12:05:00.000Z"
+  },
+  {
+    "id": "f9f1b2ca-236e-4660-9806-ad9bb7f6c045",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "genre": "Synth-pop",
+    "durationSec": 215,
+    "createdAt": "2026-12-20T12:10:00.000Z",
+    "updatedAt": "2026-12-20T12:10:00.000Z"
+  },
+  {
+    "id": "1fc95450-17b7-4c33-b4fe-212bfb763276",
+    "title": "Uleti",
+    "artist": "T-Fest",
+    "genre": "Hip-hop",
+    "durationSec": 192,
+    "createdAt": "2026-12-20T12:15:00.000Z",
+    "updatedAt": "2026-12-20T12:15:00.000Z"
+  },
+  {
+    "id": "718928ba-d74f-4ba2-8877-069fbc25f67e",
+    "title": "Skandal",
+    "artist": "T-Fest",
+    "genre": "Hip-hop",
+    "durationSec": 206,
+    "createdAt": "2026-12-20T12:20:00.000Z",
+    "updatedAt": "2026-12-20T12:20:00.000Z"
+  }
+]
