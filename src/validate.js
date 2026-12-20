@@ -1,3 +1,5 @@
+const FIELDS = ['title', 'artist', 'genre', 'durationSec'];
+
 function validateSong(body, partial = false) {
   const errors = [];
 
@@ -18,12 +20,20 @@ function validateSong(body, partial = false) {
   }
 
   if (body.durationSec !== undefined) {
-    if (typeof body.durationSec !== 'number' || body.durationSec <= 0) {
-      errors.push('durationSec must be a positive number');
+    if (!Number.isInteger(body.durationSec) || body.durationSec <= 0) {
+      errors.push('durationSec must be an integer greater than 0');
     }
   }
 
   return errors;
 }
 
-module.exports = { validateSong };
+function pickFields(body) {
+  const song = {};
+  for (const field of FIELDS) {
+    if (body[field] !== undefined) song[field] = body[field];
+  }
+  return song;
+}
+
+module.exports = { validateSong, pickFields };
