@@ -21,5 +21,3 @@ async function writeAll(songs) {
 }
 
 module.exports = { readAll, writeAll };
-
-module.exports = {};
